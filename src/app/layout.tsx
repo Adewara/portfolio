@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Poppins, Merriweather } from "next/font/google";
+import { Poppins, Merriweather, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -10,6 +10,12 @@ const poppins = Poppins({
 
 const merriweather = Merriweather({
   variable: "--font-merriweather",
+  weight: ["400", "700"],
+  subsets: ["latin"],
+});
+
+const playfair = Playfair_Display({
+  variable: "--font-display",
   weight: ["400", "700"],
   subsets: ["latin"],
 });
@@ -27,7 +33,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${poppins.variable} ${merriweather.variable} antialiased`}
+        className={`${poppins.variable} ${merriweather.variable} ${playfair.variable} antialiased`}
       >
         {children}
       </body>

@@ -4,8 +4,7 @@ Hi👋, my name is Damilare and this is my portfolio website, built with Next.js
 
 ## Getting Started
 
-fonts: poppins, merriweather
-
+-fonts: poppins, merriweather
 -Built with Next.js and TypeScript
 -react-icons
 -To be deployed on vercel
