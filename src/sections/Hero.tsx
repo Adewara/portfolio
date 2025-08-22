@@ -1,0 +1,27 @@
+import Button from "../components/Button";
+
+const Hero = () => {
+  return (
+    <section id="home" className="flex h-dvh">
+      <div className="flex flex-col justify-center items-start gap-5 px-6">
+        <h1 className="text-3xl text-accent-3">Hello👋</h1>
+        <h2 className="text-7xl font-display leading-tight font-medium">
+          I build things for the web
+        </h2>
+        <p className="mb-6 text-xl text-accent-3">
+          I&apos;m a front-end developer, proficient in a wide range of modern
+          technologies and frameworks. From simple landing pages to complex,
+          full-scale web applications, I specialize in crafting intuitive
+          interfaces that not only look great but also feel seamless to use. I
+          enjoy transforming ideas into clean, scalable, and user-friendly
+          digital experiences—front-end solutions that work beautifully across
+          devices, accessible to everyone, and tailored to meet both creative
+          and business goals.
+        </p>
+        <Button>Download Resume</Button>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;

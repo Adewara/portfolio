@@ -14,7 +14,6 @@
   --font-display: var(--font-playfair), serif;
 }
 
-h1,
 h2,
 h3,
 h4,
@@ -32,5 +31,5 @@ body {
 p,
 li,
 span {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
 }

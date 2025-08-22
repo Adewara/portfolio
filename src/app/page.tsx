@@ -1,16 +1,15 @@
-// import Button from "@/components/Button";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import Hero from "@/components/Hero";
+import Hero from "@/sections/Hero";
+import Blog from "@/sections/Blog";
+import Contact from "@/sections/Contact";
+import Projects from "@/sections/Projects";
 
 export default function Home() {
   return (
-    <div className="min-h-screen px-5 sm:px-10 lg:px-20">
-      <Navbar>Adewara Damilare</Navbar>
-      <main className="border-4 border-gray-500 flex justify-between items-center min-h">
-        <Hero />
-      </main>
-      <Footer />
+    <div className="px-5 sm:px-10 lg:px-20 space-y-32">
+      <Hero />
+      <Projects />
+      <Blog />
+      <Contact />
     </div>
   );
 }
