@@ -10,13 +10,9 @@ interface BoxProps {
 const Box = ({ icon, label, rounded, active }: BoxProps) => {
   return (
     <div
-      className={`border-2 border-accent-3 w-52 h-52 flex flex-col items-center justify-center cursor-pointer 
+      className={`border-2 border-accent-3 w-44 h-44 flex flex-col items-center justify-center cursor-pointer 
                   transform hover:scale-105 transition-all duration-500 group ${rounded} rounded-md
-                  ${
-                    active
-                      ? "border-foreground border-4 scale-105"
-                      : "text-accent-3"
-                  } 
+                  ${active ? "border-white border-4" : "text-accent-3"} 
                   hover:bg-accent-3 hover:text-accent-1`}
     >
       {/* Icon */}

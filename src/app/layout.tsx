@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import { Poppins, Merriweather, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
-import Spotlight from "@/components/Spotlight";
+// import Spotlight from "@/components/Spotlight";
 import LeftSide from "@/components/LeftSide";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -36,21 +38,24 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${poppins.variable} ${merriweather.variable} ${playfair.variable} antialiased`}
+        className={`${poppins.variable} ${merriweather.variable} ${playfair.variable} antialiased flex flex-col min-h-screen `}
       >
-        {/* Spotlight background */}
-        <Spotlight />
+        {/* <Spotlight /> */}
 
-        {/* Page wrapper: two-column layout */}
-        <div className="flex">
-          {/* LEFT SIDE: scrollable content */}
+        {/* Fixed Navbar */}
+        <Navbar>Adewara Damilare</Navbar>
+
+        {/* Middle content wrapper */}
+        <div className="flex w-9/12 mx-auto justify-center flex-1 ">
+          {/* LEFT SIDE (fixed width, doesn’t shrink) */}
           <LeftSide />
 
-          {/* RIGHT SIDE: fixed nav + boxes + footer */}
-          <main className="w-2/3 overflow-y-scroll scroll-smooth relative ">
-            {children}
-          </main>
+          {/* RIGHT SIDE (content) */}
+          <main className="w-2/3 relative overflow-y-auto">{children}</main>
         </div>
+
+        {/* Footer */}
+        <Footer />
       </body>
     </html>
   );

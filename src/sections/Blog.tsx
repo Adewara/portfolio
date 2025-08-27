@@ -1,22 +1,20 @@
 import React from "react";
+import { blogPosts } from "../data/blogPosts";
+import BlogCard from "@/components/BlogCard";
 
-const Blog = () => {
+const Blog: React.FC = () => {
   return (
-    <section id="blog" className="min-h-screen ">
-      <h1 className="text-3xl font-bold text-center my-10">Blog</h1>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil eum quis
-        magnam vitae tenetur obcaecati aperiam alias tempora illum laboriosam,
-        facilis ipsam expedita accusantium numquam illo odio in iure iusto,
-        laborum nesciunt officia hic beatae quo cumque. Rerum suscipit sequi
-        est, error magni quod libero atque tenetur eius in quibusdam sint
-        sapiente qui dignissimos distinctio iusto assumenda fugit nisi amet. Id
-        fugit labore velit dolor. Corporis, eius harum? Praesentium ratione
-        debitis officiis eligendi. Aliquid ex dolore provident voluptates autem
-        eaque ratione labore voluptate quidem non, a voluptas soluta! Expedita
-        eveniet est assumenda necessitatibus nemo libero minima, voluptas
-        veritatis ex exercitationem.
+    <section id="blog" className="min-h-screen py-16">
+      <h1 className="text-6xl font-bold text-center mb-6">Blog</h1>
+      <p className="text-center max-w-2xl mx-auto mb-12 text-gray-400">
+        Thoughts, tutorials, and insights from my journey in web development.
       </p>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-6">
+        {blogPosts.map((post) => (
+          <BlogCard key={post.id} post={post} />
+        ))}
+      </div>
     </section>
   );
 };

@@ -5,7 +5,7 @@ import Projects from "@/sections/Projects";
 
 export default function Home() {
   return (
-    <div className="px-5 sm:px-10 lg:px-20 space-y-32">
+    <div className="pl-12">
       <Hero />
       <Projects />
       <Blog />

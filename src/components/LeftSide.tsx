@@ -2,22 +2,20 @@
 
 import { useState, useEffect } from "react";
 import Box from "./Box";
-import Navbar from "./Navbar";
-import Footer from "./Footer";
 import { Folder, BookOpen, Mail, Home } from "lucide-react";
 
 const sections = [
   {
     id: "home", // section id for the Home section
-    label: "Home", // text on the box
-    icon: <Home strokeWidth={1} />, // optional icon
-    rounded: "rounded-tr-xl",
+    label: "Home", // text in the box
+    icon: <Home strokeWidth={1} />,
+    rounded: "rounded-tl-xl",
   },
   {
     id: "projects",
     label: "My Projects",
     icon: <Folder strokeWidth={1} />,
-    rounded: "rounded-tl-xl",
+    rounded: "rounded-tr-xl",
   },
   {
     id: "blog",
@@ -65,16 +63,14 @@ export default function LeftSide() {
   };
 
   return (
-    <aside className="w-1/3 h-screen flex flex-col items-center justify-between sticky top-0 p-6">
-      <Navbar title="Adewara Damilare" />
-      <div className="grid grid-cols-2 gap-6">
+    <aside className="w-1/3 h-[calc(100vh-5rem-5rem)] flex items-center justify-between sticky top-20 px-5">
+      <div className="grid grid-cols-2 gap-6 place-items-center">
         {sections.map((sec) => (
           <div key={sec.id} onClick={() => handleScrollTo(sec.id)}>
             <Box {...sec} active={activeSection === sec.id} />
           </div>
         ))}
       </div>
-      <Footer />
     </aside>
   );
 }

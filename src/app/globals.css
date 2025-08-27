@@ -14,7 +14,6 @@
   --font-display: var(--font-playfair), serif;
 }
 
-h2,
 h3,
 h4,
 h5,
@@ -33,3 +32,12 @@ li,
 span {
   font-family: var(--font-sans);
 }
+
+/* .no-scrollbar::-webkit-scrollbar {
+  display: none; 
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+} */

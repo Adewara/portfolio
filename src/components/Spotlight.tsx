@@ -15,7 +15,7 @@ export default function Spotlight() {
 
   return (
     <div
-      className="pointer-events-none fixed inset-0 z-0"
+      className="pointer-events-none fixed inset-0 -z-10"
       style={{
         background: `radial-gradient(
           500px circle at ${position.x}px ${position.y}px,
