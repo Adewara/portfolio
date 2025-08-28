@@ -22,6 +22,12 @@ export default function Button({ children }: Props) {
     });
 
     setIsClicked(false);
+
+    // trigger download
+    const link = document.createElement("a");
+    link.href = "/resume.pdf";
+    link.download = "resume.pdf";
+    link.click();
   };
 
   return (

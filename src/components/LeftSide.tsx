@@ -63,7 +63,12 @@ export default function LeftSide() {
   };
 
   return (
-    <aside className="w-1/3 h-[calc(100vh-5rem-5rem)] flex items-center justify-between sticky top-20 px-5">
+    <aside
+      className="
+    flex-col w-full px-5
+    lg:flex lg:w-1/3 lg:h-[calc(100vh-5rem-5rem)] lg:sticky lg:top-20
+  "
+    >
       <div className="grid grid-cols-2 gap-6 place-items-center">
         {sections.map((sec) => (
           <div key={sec.id} onClick={() => handleScrollTo(sec.id)}>

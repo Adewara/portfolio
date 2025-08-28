@@ -14,6 +14,10 @@ module.exports = {
         accent3: "var(--color-accent-3)",
         deepBrown: "var(--color-deep-brown)",
       },
+      screens: {
+        tiny: "360px",
+        xs: "480px",
+      },
     },
   },
   plugins: [],

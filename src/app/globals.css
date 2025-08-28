@@ -14,7 +14,57 @@
   --font-display: var(--font-playfair), serif;
 }
 
-h3,
+/* ======================
+   COMING SOON THEMES
+   ====================== */
+
+/* Ocean Theme
+@theme ocean {
+  --color-background: #1b2a41;
+  --color-foreground: #e6f1ff;
+  --color-deep-blue: #162231;
+
+  --color-accent-1: #1e88e5;
+  --color-accent-2: #26c6da;
+  --color-accent-3: #80deea;
+
+  --font-sans: var(--font-inter), sans-serif;
+  --font-serif: var(--font-merriweather), serif;
+  --font-display: var(--font-montserrat), sans-serif;
+}
+*/
+
+/* Sunset Theme */
+/* @theme sunset {
+  --color-background: #2e1a1a;
+  --color-foreground: #fff5f0;
+  --color-deep-red: #1a0e0e;
+
+  --color-accent-1: #e85d04;
+  --color-accent-2: #f48c06;
+  --color-accent-3: #f9dcc4;
+
+  --font-sans: var(--font-poppins), sans-serif;
+  --font-serif: var(--font-lora), serif;
+  --font-display: var(--font-playfair), serif;
+} */
+
+/* Nature Theme */
+
+/* @theme nature {
+  --color-background: #2e3d2b;
+  --color-foreground: #f0f7f1;
+  --color-deep-brown: #1b2616;
+
+  --color-accent-1: #4f772d;
+  --color-accent-2: #90a955;
+  --color-accent-3: #d9bf77;
+
+  --font-sans: var(--font-poppins), sans-serif;
+  --font-serif: var(--font-merriweather), serif;
+  --font-display: var(--font-playfair), serif;
+} */
+
 h4,
 h5,
 h6 {

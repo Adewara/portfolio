@@ -10,7 +10,7 @@ export default function Navbar({ children }: Props) {
   };
 
   return (
-    <nav className="fixed top-0 left-0 w-full h-20 flex items-center justify-center font-sans font-bold text-4xl z-10 bg-background">
+    <nav className="hidden fixed top-0 left-0 w-full h-20 lg:flex items-center justify-center font-sans font-bold text-4xl z-10 bg-background">
       <span
         onClick={handleClick}
         className="hover:text-accent-3 transition-colors duration-500"

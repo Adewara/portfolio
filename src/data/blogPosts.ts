@@ -31,26 +31,7 @@ export const blogPosts: BlogPost[] = [
     topic: "JavaScript",
     description: "A deep dive into closures and how they work in JavaScript.",
   },
-  {
-    id: 5,
-    title: "TypeScript Basics",
-    topic: "TypeScript",
-    description:
-      "A guide to getting started with TypeScript for scalable JavaScript apps.",
-  },
-  {
-    id: 6,
-    title: "React Components 101",
-    topic: "React",
-    description: "An introduction to building reusable UI components in React.",
-  },
 
-  {
-    id: 7,
-    title: "Styling with Tailwind CSS",
-    topic: "CSS",
-    description: "How to rapidly build modern websites using Tailwind CSS.",
-  },
   {
     id: 8,
     title: "Git & GitHub Workflow",

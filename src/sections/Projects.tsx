@@ -2,22 +2,28 @@
 // eslint-disable
 
 import { useState } from "react";
-import { FaGithub } from "react-icons/fa";
+import { motion, AnimatePresence } from "framer-motion";
+import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
+import Icon from "@/components/Icon";
 
 const projects = [
   {
     id: 1,
     title: "Portfolio Website",
-    description: "A personal portfolio built with HTML, CSS, and JavaScript.",
+    description:
+      "my personal portfolio website built with Next.js and Tailwind CSS.",
     image: "/images/portfolio.png",
-    github: "https://github.com/adewara/portfolio",
+    github: "https://github.com/adewara/portfolio-website",
+    demo: "https://adewara.dev",
   },
   {
     id: 2,
     title: "Blog Platform",
-    description: "A blog app with bookmarking functionality and a modern UI.",
+    description:
+      "A football blog app with bookmarking functionality and a modern UI.",
     image: "/images/blog.png",
     github: "https://github.com/adewara/football-blog",
+    demo: "https://football-blog-demo.vercel.app",
   },
   {
     id: 3,
@@ -25,6 +31,7 @@ const projects = [
     description: "A responsive dashboard layout with charts and widgets.",
     image: "/images/dashboard.png",
     github: "https://github.com/adewara/dashboard-ui",
+    demo: "https://dashboard-demo.vercel.app",
   },
 ];
 
@@ -33,67 +40,106 @@ export default function ProjectsSection() {
   const activeProject = projects.find((p) => p.id === activeId)!;
 
   return (
-    <section id="projects" className="py-16 h-screen">
-      <h2 className="text-6xl font-bold mb-12 text-center">Projects</h2>
+    <section id="projects" className="py-20 h-screen">
+      <div className="flex flex-col justify-center items-start gap-5 h-full">
+        <h2 className="text-2xl font-semibold mb-6 text-center uppercase text-accent-3">
+          Some things i've built
+        </h2>
 
-      <div className="flex max-w-5xl mx-auto border-5 items-center">
-        {/* LEFT: timeline (border-left) + titles */}
-        <div className="w-1/3 pr-8">
-          <ul className="space-y-1">
-            {projects.map((proj) => {
-              const isActive = proj.id === activeId;
-              return (
-                <li key={proj.id}>
-                  <button
-                    onClick={() => setActiveId(proj.id)}
-                    className={`w-full border-l-2 pl-4 py-3 text-left transition-colors
-                      ${
-                        isActive
-                          ? "border-foreground text-foreground"
-                          : "border-accent-3/40 text-accent-3 hover:text-foreground/90 hover:border-accent-3"
-                      }`}
-                  >
-                    {proj.title}
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
+        <div className="flex max-w-5xl mx-auto items-center p-6 rounded-lg">
+          {/* LEFT: timeline + titles */}
+          <div className="w-1/3 pr-8 relative">
+            {/* Full vertical line in accent-2 */}
+            <div className="absolute left-0 top-0 h-full w-[2px] bg-accent-2" />
 
-        {/* RIGHT: active project details */}
-        <div className="flex-1">
-          <div className="flex gap-6 items-start">
-            {/* Image (16:9 @ ~300px wide) */}
-            <div className="w-[300px]">
-              <div className="aspect-video rounded-md overflow-hidden border border-accent-3/40">
-                {/* <img
-                  src={activeProject.image}
-                  alt={activeProject.title}
-                  className="w-full h-full object-cover"
-                /> */}
-              </div>
-            </div>
-
-            {/* Title & description */}
-            <div className="flex-1">
-              <h3 className="text-2xl font-semibold mb-2">
-                {activeProject.title}
-              </h3>
-              <p className="text-accent-3">{activeProject.description}</p>
-            </div>
+            <ul className="space-y-1 relative">
+              {projects.map((proj) => {
+                const isActive = proj.id === activeId;
+                return (
+                  <li key={proj.id} className="relative">
+                    <button
+                      onClick={() => setActiveId(proj.id)}
+                      className={`relative w-full pl-6 py-3 text-left transition-colors duration-300
+                        ${
+                          isActive
+                            ? "text-foreground font-medium"
+                            : "text-accent-3 hover:text-foreground/90"
+                        }`}
+                    >
+                      {proj.title}
+                      {isActive && (
+                        <motion.span
+                          layoutId="activeIndicator"
+                          className="absolute left-0 top-0 h-full w-[2px] bg-foreground"
+                          transition={{
+                            type: "spring",
+                            stiffness: 400,
+                            damping: 30,
+                          }}
+                        />
+                      )}
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
 
-          {/* GitHub icon only */}
-          <a
-            href={activeProject.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex mt-6 text-foreground hover:text-accent-3 transition-colors"
-            aria-label="View project on GitHub"
-          >
-            <FaGithub className="text-2xl" />
-          </a>
+          {/* RIGHT: active project details */}
+          <div className="flex-1">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeProject.id}
+                initial={{ opacity: 0, x: 30 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: -30 }}
+                transition={{ duration: 0.4 }}
+                className="flex flex-col"
+              >
+                <div className="flex gap-6 items-start">
+                  {/* Image */}
+                  <div className="w-[300px]">
+                    <div className="aspect-video rounded-md overflow-hidden border border-accent-3/40">
+                      <motion.img
+                        src={activeProject.image}
+                        alt={activeProject.title}
+                        className="w-full h-full object-cover"
+                        initial={{ scale: 1.05 }}
+                        animate={{ scale: 1 }}
+                        transition={{ duration: 0.5 }}
+                      />
+                    </div>
+                  </div>
+
+                  {/* Title & description */}
+                  <div className="flex-1">
+                    <h3 className="text-xl font-semibold mb-2">
+                      {activeProject.title}
+                    </h3>
+                    <p className="text-accent-3">{activeProject.description}</p>
+
+                    {/* Action icons */}
+                    <div className="flex justify-end gap-4 mt-6">
+                      <Icon
+                        href={activeProject.github}
+                        variant="default"
+                        size="md"
+                      >
+                        <FaGithub />
+                      </Icon>
+                      <Icon
+                        href={activeProject.demo}
+                        variant="external"
+                        size="md"
+                      >
+                        <FaExternalLinkAlt />
+                      </Icon>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            </AnimatePresence>
+          </div>
         </div>
       </div>
     </section>
