@@ -43,7 +43,7 @@ export default function ProjectsSection() {
     <section id="projects" className="py-20 h-screen">
       <div className="flex flex-col justify-center items-start gap-5 h-full">
         <h2 className="text-2xl font-semibold mb-6 text-center uppercase text-accent-3">
-          Some things i've built
+          Some things i&apos;ve built
         </h2>
 
         <div className="flex max-w-5xl mx-auto items-center p-6 rounded-lg">
