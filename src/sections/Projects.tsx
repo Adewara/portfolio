@@ -2,7 +2,7 @@
 // eslint-disable
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "@/components/FramerWrapper";
 import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 import Icon from "@/components/Icon";
 
@@ -14,7 +14,7 @@ const projects = [
       "my personal portfolio website built with Next.js and Tailwind CSS.",
     image: "/images/portfolio.png",
     github: "https://github.com/adewara/portfolio-website",
-    demo: "https://adewara.dev",
+    demo: "https://adewara.vercel.app",
   },
   {
     id: 2,

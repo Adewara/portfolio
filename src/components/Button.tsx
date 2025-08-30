@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useAnimation } from "framer-motion";
+import { motion, useAnimation } from "@/components/FramerWrapper";
 import { Download } from "lucide-react";
 import { useState } from "react";
 
