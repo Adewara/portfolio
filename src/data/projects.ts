@@ -4,6 +4,7 @@ export type Project = {
   description: string;
   image: string;
   link?: string;
+  github?: string;
 };
 
 // LATER; add github links to each project
