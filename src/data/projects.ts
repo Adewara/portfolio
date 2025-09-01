@@ -26,6 +26,7 @@ export const projects: Project[] = [
       "A football blog platform with bookmarks, dashboard, and article management.",
     image: "/images/projects/football-blog.png",
     link: "https://yourblog.com",
+    github: "https://github.com/adewara/football-blog",
   },
   {
     id: 3,
@@ -34,6 +35,7 @@ export const projects: Project[] = [
       "A dashboard for managing blog posts with a sidebar, modals, and smooth UX.",
     image: "/images/projects/dashboard.png",
     link: "https://yourdashboard.com",
+    github: "https://github.com/adewara/football-blog",
   },
   {
     id: 4,
@@ -42,5 +44,6 @@ export const projects: Project[] = [
       "An online store with product pages, shopping cart, and Stripe checkout.",
     image: "/images/projects/store.png",
     link: "https://yourecommerce.com",
+    github: "https://github.com/adewara/football-blog",
   },
 ];
