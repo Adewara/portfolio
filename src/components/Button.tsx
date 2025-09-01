@@ -10,6 +10,7 @@ type Props = {
 
 export default function Button({ children }: Props) {
   const controls = useAnimation();
+  // eslint-disable-next-line
   const [isClicked, setIsClicked] = useState(false);
 
   const handleClick = async () => {
