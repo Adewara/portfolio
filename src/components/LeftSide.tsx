@@ -6,8 +6,8 @@ import { Folder, BookOpen, Mail, Home } from "lucide-react";
 
 const sections = [
   {
-    id: "home", // section id for the Home section
-    label: "Home", // text in the box
+    id: "home",
+    label: "Home",
     icon: <Home strokeWidth={1} />,
     rounded: "rounded-tl-xl",
   },
@@ -63,13 +63,8 @@ export default function LeftSide() {
   };
 
   return (
-    <aside
-      className="
-    flex-col w-full px-5
-    lg:flex lg:w-1/3 lg:h-[calc(100vh-5rem-5rem)] lg:sticky lg:top-20
-  "
-    >
-      <div className="grid grid-cols-2 gap-6 place-items-center">
+    <aside className="hidden lg:flex flex-col px-5 justify-center w-1/3 h-[calc(100vh-5rem-5rem)] sticky top-20">
+      <div className="grid grid-cols-2 gap-6 place-items-center w-96 h-96">
         {sections.map((sec) => (
           <div key={sec.id} onClick={() => handleScrollTo(sec.id)}>
             <Box {...sec} active={activeSection === sec.id} />

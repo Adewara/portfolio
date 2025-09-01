@@ -46,12 +46,14 @@ export default function RootLayout({
         <Navbar>Adewara Damilare</Navbar>
 
         {/* Middle content wrapper */}
-        <div className="lg:flex w-11/12 mx-auto justify-center flex-1 ">
+        <div className="flex lg:w-9/12 mx-auto justify-center flex-1">
           {/* LEFT SIDE (fixed width, doesn’t shrink) */}
           <LeftSide />
 
-          {/* RIGHT SIDE (content) */}
-          <main className="lg:w-2/3 relative overflow-y-auto">{children}</main>
+          {/* RIGHT SIDE */}
+          <main className="lg:w-2/3 w-10/12 relative overflow-y-auto">
+            {children}
+          </main>
         </div>
 
         {/* Footer */}

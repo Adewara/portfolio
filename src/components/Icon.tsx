@@ -6,7 +6,7 @@ type IconProps = {
   hover?: string;
   size?: "sm" | "md" | "lg";
   children: ReactNode;
-  variant?: "default" | "external"; // NEW
+  variant?: "default" | "external";
 };
 
 const sizeMap = {
