@@ -5,7 +5,7 @@ import Projects from "@/sections/Projects";
 
 export default function Home() {
   return (
-    <div className="pl-12">
+    <div className="lg:pl-12">
       <Hero />
       <Projects />
       <Blog />

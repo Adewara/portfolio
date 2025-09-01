@@ -85,7 +85,7 @@ export default function Navbar({ children }: Props) {
         {/* X icon within sidebar */}
         <button
           onClick={() => setOpen(false)}
-          className="absolute top-6 right-6 cursor-pointer p-2"
+          className="absolute top-6 right-6 cursor-pointer pr-6"
           aria-label="Close menu"
         >
           <X size={32} />
@@ -94,21 +94,21 @@ export default function Navbar({ children }: Props) {
         <div className="flex flex-col w-full mt-8">
           <button
             onClick={() => handleNavClick("home")}
-            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-b border-muted/30"
+            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-accent-2/40 border-b border-muted/30"
           >
             <Home strokeWidth={1} /> Home
           </button>
 
           <button
             onClick={() => handleNavClick("projects")}
-            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-b border-muted/30"
+            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-accent-2/40 border-b border-muted/30"
           >
             <Folder strokeWidth={1} /> My Projects
           </button>
 
           <button
             onClick={() => handleNavClick("blog")}
-            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-b border-muted/30"
+            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-accent-2/40 border-b border-muted/30"
           >
             <BookOpen strokeWidth={1} /> My Blog
           </button>
