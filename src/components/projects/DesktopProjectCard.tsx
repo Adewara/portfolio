@@ -34,7 +34,7 @@ export function DesktopProjectCard({
           <Icon href={project.github} variant="default" size="md">
             <FaGithub />
           </Icon>
-          <Icon href={project.demo} variant="external" size="md">
+          <Icon href={project.link} variant="external" size="md">
             <FaExternalLinkAlt />
           </Icon>
         </div>

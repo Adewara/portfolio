@@ -1,14 +1,12 @@
-import { StaticImageData } from "next/image";
-
 export type Project = {
   id: number;
   title: string;
   description: string;
-  image: string | StaticImageData;
+  image: string;
   link?: string;
 };
 
-// LATER; add github and demo links to each project
+// LATER; add github links to each project
 
 export const projects: Project[] = [
   {
@@ -17,7 +15,7 @@ export const projects: Project[] = [
     description:
       "A modern responsive portfolio built with Next.js, TailwindCSS, and Framer Motion.",
     image: "/images/projects/portfolio.png",
-    link: "https://adewara.vercel.com",
+    link: "https://adewara.vercel.app",
   },
   {
     id: 2,
