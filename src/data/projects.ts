@@ -7,8 +7,6 @@ export type Project = {
   github?: string;
 };
 
-// LATER; add github links to each project
-
 export const projects: Project[] = [
   {
     id: 1,

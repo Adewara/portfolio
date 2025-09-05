@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Poppins, Merriweather, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
-// import Spotlight from "@/components/Spotlight";
+import StarfieldBackground from "@/components/StarfieldBackground";
 import LeftSide from "@/components/LeftSide";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -40,13 +40,13 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} ${merriweather.variable} ${playfair.variable} antialiased flex flex-col min-h-screen `}
       >
-        {/* <Spotlight /> */}
+        {/* 🌌 Starfield Background */}
+        <StarfieldBackground />
 
         {/* Fixed Navbar */}
         <Navbar>Adewara Damilare</Navbar>
 
         {/* Middle content wrapper */}
-        {/* <div className="flex lg:w-9/12 mx-auto justify-center flex-1"> */}
         <div className="flex w-full max-w-7xl mx-auto px-6 lg:px-12 justify-center flex-1">
           {/* LEFT SIDE (fixed width, doesn’t shrink) */}
           <LeftSide />

@@ -11,9 +11,9 @@ export default function ProjectsSection() {
   };
 
   return (
-    <section id="projects" className="py-20 h-full">
-      <div className="flex flex-col justify-center items-start gap-5">
-        <h2 className="text-2xl font-semibold mb-6 text-center uppercase text-accent-3">
+    <section id="projects" className="py-20 min-h-screen flex items-center">
+      <div className="flex flex-col justify-center items-start gap-5 w-full">
+        <h2 className="text-2xl font-semibold mb-6 uppercase text-accent-3 text-center lg:text-left w-full">
           Some things i&apos;ve built
         </h2>
 
