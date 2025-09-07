@@ -40,7 +40,7 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} ${merriweather.variable} ${playfair.variable} antialiased flex flex-col min-h-screen `}
       >
-        {/* 🌌 Starfield Background */}
+        {/* Starfield Background */}
         <StarfieldBackground />
 
         {/* Fixed Navbar */}

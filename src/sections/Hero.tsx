@@ -2,10 +2,10 @@ import Button from "../components/Button";
 
 const Hero = () => {
   return (
-    <section id="home" className="flex h-dvh">
+    <section id="hero" className="flex h-dvh">
       <div className="flex flex-col justify-center items-start gap-5">
-        <h1 className="lg:text-2xl sm:text-xl text-accent-3">Welcome🎉</h1>
-        <h2 className="lg:text-6xl font-display leading-tight font-medium">
+        <h1 className="text-2xl text-accent-3">Welcome🎉</h1>
+        <h2 className="lg:text-6xl md:text-5xl text-4xl font-display leading-tight font-medium">
           I build things for the web
         </h2>
         <p className="mb-6 text-md text-accent-3">

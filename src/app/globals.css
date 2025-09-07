@@ -9,6 +9,8 @@
   --color-accent-2: #a47148;
   --color-accent-3: #d7bfae;
 
+  --shadow-navbar: 0 2px 8px rgba(0, 0, 0, 0.15);
+
   --font-sans: var(--font-poppins), sans-serif;
   --font-serif: var(--font-merriweather), serif;
   --font-display: var(--font-playfair), serif;

@@ -13,7 +13,7 @@ export function DesktopProjectCard({
 
   return (
     <div className="flex gap-6 items-start">
-      <div className="w-[300px]">
+      <div className="w-[280px]">
         <div className="aspect-video rounded-md overflow-hidden border border-accent-3/40">
           <motion.img
             src={project.image}

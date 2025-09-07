@@ -6,7 +6,7 @@ import { Folder, BookOpen, Mail, Home } from "lucide-react";
 
 const sections = [
   {
-    id: "home",
+    id: "hero",
     label: "Home",
     icon: <Home strokeWidth={1} />,
     rounded: "rounded-tl-xl",
@@ -32,14 +32,25 @@ const sections = [
 ];
 
 export default function LeftSide() {
-  const [activeSection, setActiveSection] = useState(sections[0].id);
+  const [activeSection, setActiveSection] = useState("hero");
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
+        const visibleSections: string[] = [];
+
         entries.forEach((entry) => {
-          if (entry.isIntersecting) setActiveSection(entry.target.id);
+          if (entry.isIntersecting) {
+            visibleSections.push(entry.target.id);
+          }
         });
+
+        if (visibleSections.length > 0) {
+          setActiveSection(visibleSections[0]);
+        } else {
+          // fallback: always highlight hero
+          setActiveSection("hero");
+        }
       },
       { root: null, threshold: 0.5 }
     );

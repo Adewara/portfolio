@@ -4,7 +4,7 @@ interface BoxProps {
   icon: ReactNode;
   label: string;
   rounded?: string;
-  active?: boolean; // Indicates if this box is the active section
+  active?: boolean;
 }
 
 const Box = ({ icon, label, rounded, active }: BoxProps) => {
