@@ -1,4 +1,3 @@
-// components/StarfieldBackground.tsx
 "use client";
 
 import React, { useEffect, useState } from "react";
@@ -17,13 +16,13 @@ export default function StarfieldBackground() {
 
   const generateStars = (count: number): Star[] =>
     Array.from({ length: count }).map(() => {
-      const size = 0.5 + Math.random() * 2; // between 0.5px and 2.5px
+      const size = 0.5 + Math.random() * 2;
       return {
         top: `${Math.random() * 100}%`,
         left: `${Math.random() * 100}%`,
         size: `${size}px`,
         duration: `${2 + Math.random() * 4}s`,
-        opacity: Math.random() * 0.8 + 0.2, // keep visible but varied
+        opacity: Math.random() * 0.8 + 0.2,
         drift: `${10 + Math.random() * 20}s`,
       };
     });
@@ -31,9 +30,9 @@ export default function StarfieldBackground() {
   useEffect(() => {
     const handleResize = () => {
       const width = window.innerWidth;
-      let count = 40; // mobile
-      if (width >= 1024) count = 120; // desktop
-      else if (width >= 640) count = 80; // tablet
+      let count = 35; // mobile
+      if (width >= 1024) count = 110; // desktop
+      else if (width >= 640) count = 70; // tablet
       setStars(generateStars(count));
     };
 

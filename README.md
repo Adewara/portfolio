@@ -1,20 +1,76 @@
-#My Portfolio Website
+# 🌐 Adewara Damilare – Portfolio Website
 
-Hi👋, my name is Damilare and this is my portfolio website, built with Next.js, Typescript and Typescript.
+Hi 👋, welcome to my personal portfolio website!  
+This project showcases my skills as a **Frontend Developer**, highlights my **projects**, and provides ways to connect with me.
 
-## Getting Started
+🔗 **Live Demo:** [adewara.vercel.app](https://adewara.vercel.app/)
 
--fonts: poppins, merriweather, playfair
--Built with Next.js and TypeScript
--react-icons, lucide-react
--link: https://adewara.vercel.app/
--framer-motion
--active class on square pages
--project, contact and blog pages
--download resume icon and animations
--only right part of page scroll, like Britatny Chiang's
+---
 
-pending:
--background animations
--multiple themes
--responsive layout and custom breakpoints
+## 🚀 Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Fonts:** Poppins, Merriweather, Playfair Display (Google Fonts)
+- **Icons:** [Lucide React](https://lucide.dev/), [React Icons](https://react-icons.github.io/react-icons/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+
+---
+
+## ✨ Features
+
+- 🎨 Clean, responsive UI with custom typography
+- 📌 Interactive left-side navigation with **active section highlighting**
+- 📄 Project, Blog, and Contact pages
+- 🌌 Custom **starfield background animation**
+- ⬇️ Resume download button with animated icon
+- ⚡ Built with modern tooling (Next.js + TypeScript)
+
+---
+
+## 📸 Screenshots
+
+_(will be added later)_
+
+---
+
+## 📂 Project Structure
+
+```bash
+/
+├── app/               # Next.js app router pages
+├── components/        # Reusable UI components
+├── public/            # Static assets (resume.pdf, images, etc.)
+├── context/           # Context, to manage state
+├── data/              # Projects data and temporary blogpost data
+├── sections/          # Sections
+└── ...
+```
+
+🛠️ Getting Started
+
+Clone the repo and install dependencies:
+git clone https://github.com/your-username/portfolio.git
+cd portfolio
+npm install
+
+Run the development server:
+npm run dev
+
+Open http://localhost:3000
+in your browser.
+
+🎯 Roadmap
+Multiple themes (light/dark)
+Blog post content system (MDX or CMS)
+More animations and micro-interactions
+
+🤝 Contributing
+
+This is a personal portfolio project, but suggestions and ideas are welcome!
+Feel free to open an issue or submit a PR.
+
+📬 Contact
+Website: adewara.vercel.app
+Email: adewaradan1@gmail.com

@@ -1,86 +1,24 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { Menu, X, Folder, BookOpen, Mail, Home } from "lucide-react";
+import { Menu, X, Home, Folder, BookOpen, Mail } from "lucide-react";
+import { useNavbar } from "../context/NavbarContext";
 
-type Props = {
-  children: React.ReactNode;
-};
-
-export default function Navbar({ children }: Props) {
-  const [open, setOpen] = useState(false);
-  const [showOverlay, setShowOverlay] = useState(false);
-
-  const [showMobileNav, setShowMobileNav] = useState(true);
-  const [scrolled, setScrolled] = useState(false);
-  const [pastHero, setPastHero] = useState(false);
-
-  // ✅ Detect when hero is out of view
-  useEffect(() => {
-    const hero = document.getElementById("hero");
-    if (!hero) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        setPastHero(!entry.isIntersecting);
-      },
-      { threshold: 0.1 } // 10% visible = still in hero
-    );
-
-    observer.observe(hero);
-    return () => observer.disconnect();
-  }, []);
-
-  // ✅ Scroll behavior (only active once past hero)
-  useEffect(() => {
-    let lastScrollY = window.scrollY;
-
-    const handleScroll = () => {
-      const currentScrollY = window.scrollY;
-
-      setScrolled(currentScrollY > 0);
-
-      if (!pastHero) {
-        // inside hero → always show
-        setShowMobileNav(true);
-        return;
-      }
-
-      // past hero → hide/show on scroll
-      if (currentScrollY > lastScrollY && currentScrollY > 80) {
-        setShowMobileNav(false);
-      } else {
-        setShowMobileNav(true);
-      }
-
-      lastScrollY = currentScrollY;
-    };
-
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [pastHero]);
-
-  // ✅ Keep overlay until fade-out ends
-  useEffect(() => {
-    if (open) {
-      setShowOverlay(true);
-      document.body.style.overflow = "hidden";
-    } else {
-      const timeout = setTimeout(() => setShowOverlay(false), 300);
-      document.body.style.overflow = "";
-      return () => clearTimeout(timeout);
-    }
-  }, [open]);
+export default function Navbar({ children }: { children: React.ReactNode }) {
+  const { open, setOpen, showOverlay, showMobileNav, scrolled } = useNavbar();
 
   const handleClick = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   };
 
   const handleNavClick = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
-      setOpen(false);
+    if (typeof window !== "undefined") {
+      const el = document.getElementById(id);
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth" });
+        setOpen(false);
+      }
     }
   };
 
@@ -118,7 +56,7 @@ export default function Navbar({ children }: Props) {
         </button>
       </nav>
 
-      {/* Dark overlay */}
+      {/* Overlay */}
       {showOverlay && (
         <div
           onClick={() => setOpen(false)}
@@ -145,25 +83,25 @@ export default function Navbar({ children }: Props) {
         <div className="flex flex-col w-full mt-8">
           <button
             onClick={() => handleNavClick("hero")}
-            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-accent-2/40 border-b border-muted/30"
+            className="flex items-center gap-3 uppercase hover:text-accent-3 py-4 w-full text-left border-b border-muted/30"
           >
             <Home strokeWidth={1} /> Home
           </button>
           <button
             onClick={() => handleNavClick("projects")}
-            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-accent-2/40 border-b border-muted/30"
+            className="flex items-center gap-3 uppercase hover:text-accent-3 py-4 w-full text-left border-b border-muted/30"
           >
             <Folder strokeWidth={1} /> My Projects
           </button>
           <button
             onClick={() => handleNavClick("blog")}
-            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left border-accent-2/40 border-b border-muted/30"
+            className="flex items-center gap-3 uppercase hover:text-accent-3 py-4 w-full text-left border-b border-muted/30"
           >
             <BookOpen strokeWidth={1} /> My Blog
           </button>
           <button
             onClick={() => handleNavClick("contact")}
-            className="flex items-center gap-3 uppercase cursor-pointer hover:text-accent-3 transition-colors duration-300 py-4 w-full text-left"
+            className="flex items-center gap-3 uppercase hover:text-accent-3 py-4 w-full text-left"
           >
             <Mail strokeWidth={1} /> Contact Me
           </button>

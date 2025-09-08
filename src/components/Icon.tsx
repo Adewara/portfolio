@@ -22,13 +22,16 @@ export default function Icon({
   children,
   variant = "default",
 }: IconProps) {
+  // ✅ shape: rounded rectangle by default, full circle at lg+
+  const shapeClasses = "rounded-lg lg:rounded-full";
+
   // choose styles based on variant
   const baseClasses =
     variant === "default"
-      ? `flex items-center justify-center rounded-lg bg-deep-brown text-white transition-colors duration-500 ${
+      ? `flex items-center justify-center ${shapeClasses} bg-deep-brown text-white transition-colors duration-500 ${
           hover || ""
         } ${sizeMap[size]}`
-      : `flex items-center justify-center rounded-lg text-accent-3 ${sizeMap[size]} transition-colors duration-300`;
+      : `flex items-center justify-center ${shapeClasses} text-accent-3 ${sizeMap[size]} transition-colors duration-300`;
 
   if (href) {
     if (variant === "external") {
@@ -46,7 +49,6 @@ export default function Icon({
       );
     }
 
-    // normal footer/social icon
     return (
       <a
         href={href}

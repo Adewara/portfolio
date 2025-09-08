@@ -6,6 +6,7 @@ import StarfieldBackground from "@/components/StarfieldBackground";
 import LeftSide from "@/components/LeftSide";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { NavbarProvider } from "@/context/NavbarContext";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -40,23 +41,27 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} ${merriweather.variable} ${playfair.variable} antialiased flex flex-col min-h-screen `}
       >
-        {/* Starfield Background */}
-        <StarfieldBackground />
+        <NavbarProvider>
+          {/* Starfield Background */}
+          <StarfieldBackground />
 
-        {/* Fixed Navbar */}
-        <Navbar>Adewara Damilare</Navbar>
+          {/* Fixed Navbar */}
+          <Navbar>Adewara Damilare</Navbar>
 
-        {/* Middle content wrapper */}
-        <div className="flex w-full max-w-7xl mx-auto px-6 lg:px-12 justify-center flex-1">
-          {/* LEFT SIDE (fixed width, doesn’t shrink) */}
-          <LeftSide />
+          {/* Middle content wrapper */}
+          <div className="flex w-full max-w-7xl mx-auto px-6 lg:px-12 justify-center flex-1">
+            {/* LEFT SIDE (fixed width, doesn’t shrink) */}
+            <LeftSide />
 
-          {/* RIGHT SIDE */}
-          <main className="lg:w-2/3 relative overflow-y-auto">{children}</main>
-        </div>
+            {/* RIGHT SIDE */}
+            <main className="lg:w-2/3 relative overflow-y-auto">
+              {children}
+            </main>
+          </div>
 
-        {/* Footer */}
-        <Footer />
+          {/* Footer */}
+          <Footer />
+        </NavbarProvider>
       </body>
     </html>
   );
