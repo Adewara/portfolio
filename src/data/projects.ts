@@ -21,10 +21,9 @@ export const projects: Project[] = [
     id: 2,
     title: "Football Blog",
     description:
-      "A football blog platform with bookmarks, dashboard, and article management.",
+      "A football blog platform with bookmarks, dashboard, authentication and article management.",
     image: "/images/football-blog.png",
-
-    link: "https://yourblog.com",
+    link: "https://football-blog-project.netlify.app",
     github: "https://github.com/adewara/football-blog",
   },
   // {

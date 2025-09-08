@@ -51,8 +51,8 @@ _(will be added later)_
 🛠️ Getting Started
 
 Clone the repo and install dependencies:
-git clone https://github.com/your-username/portfolio.git
-cd portfolio
+git clone https://github.com/adewara/portfolio.git
+cd my-portfolio-website
 npm install
 
 Run the development server:
