@@ -15,7 +15,7 @@ export const projects: Project[] = [
       "A modern responsive portfolio built with Next.js, TailwindCSS, and Framer Motion.",
     image: "/images/portfolio.png",
     link: "https://adewara.vercel.app",
-    github: "https://github.com/adewara/portfolio-website",
+    github: "https://github.com/adewara/portfolio",
   },
   {
     id: 2,
