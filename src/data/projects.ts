@@ -21,21 +21,24 @@ export const projects: Project[] = [
     id: 2,
     title: "Football Blog",
     description:
-      "A football blog platform with bookmarks, dashboard, authentication and article management.",
+      "A football blog with bookmarks, authentication and article management.",
     image: "/images/football-blog.png",
     link: "https://football-blog-project.netlify.app",
     github: "https://github.com/adewara/football-blog",
   },
-  // {
-  //   id: 3,
-  //   title: "Dashboard App",
-  //   description:
-  //     "A dashboard for managing blog posts with a sidebar, modals, and smooth UX.",
-  //   image: "/images/portfolio.png",
 
-  //   link: "https://yourdashboard.com",
-  //   github: "https://github.com/adewara/football-blog",
-  // },
+  {
+    id: 3,
+    title: "Signalist App",
+    description:
+      "An app for monitoring investments in the stock market",
+    image: "/images/portfolio.png",
+    link: "https://signalist-stocks-app.com",
+    github: "https://github.com/adewara/signalist",
+  },
+
+  //
+  //
   // {
   //   id: 4,
   //   title: "E-commerce Store",
