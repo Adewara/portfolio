@@ -16,9 +16,11 @@
   --font-display: var(--font-playfair), serif;
 }
 
+
 /* ======================
    COMING SOON THEMES
    ====================== */
+
 
 /* Cherry Blossom Theme
 @theme ocean {
@@ -29,6 +31,7 @@
   --color-accent-1: #1e88e5;
   --color-accent-2: #26c6da;
   --color-accent-3: #80deea;
+
 
   --font-sans: var(--font-inter), sans-serif;
   --font-serif: var(--font-merriweather), serif;

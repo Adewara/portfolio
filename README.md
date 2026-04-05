@@ -1,76 +1,77 @@
-# 🌐 Adewara Damilare – Portfolio Website
+# My Portfolio Website
 
-Hi 👋, welcome to my personal portfolio website!  
-This project showcases my skills as a **Frontend Developer**, highlights my **projects**, and provides ways to connect with me.
+This repository contains the source code for my previous personal portfolio website, designed to showcase my projects, skills, and experience as a software developer.
 
-🔗 **Live Demo:** [adewara.vercel.app](https://adewara.vercel.app/)
+## Table of Contents
 
----
+- [Features](#features)
+- [Technologies Used](#technologies-used)
+- [Project Structure](#project-structure)
 
-## 🚀 Tech Stack
 
-- **Framework:** [Next.js](https://nextjs.org/) (App Router)
-- **Language:** [TypeScript](https://www.typescriptlang.org/)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-- **Fonts:** Poppins, Merriweather, Playfair Display (Google Fonts)
-- **Icons:** [Lucide React](https://lucide.dev/), [React Icons](https://react-icons.github.io/react-icons/)
-- **Animations:** [Framer Motion](https://www.framer.com/motion/)
 
----
+## Features
 
-## ✨ Features
+- **Modern UI/UX**: Clean, intuitive, and visually engaging design.
+- **Responsive Design**: Optimized for various screen sizes, from desktops to mobile devices.
+- **Project Showcase**: Dedicated section to highlight key projects with descriptions, links to live demos, and GitHub repositories.
+- **Dynamic Content**: Easily manage projects and blog posts through structured data files.
+- **Performance**: Built with Next.js for server-side rendering and static site generation benefits.
+- **Animations**: Subtle and engaging animations powered by Framer Motion.
 
-- 🎨 Clean, responsive UI with custom typography
-- 📌 Interactive left-side navigation with **active section highlighting**
-- 📄 Project, Blog, and Contact pages
-- 🌌 Custom **starfield background animation**
-- ⬇️ Resume download button with animated icon
-- ⚡ Built with modern tooling (Next.js + TypeScript)
+## Technologies Used
 
----
+This project leverages a powerful stack of modern web technologies:
 
-## 📸 Screenshots
+- **Next.js 15.x**: A React framework for building fast, scalable, and SEO-friendly applications.
+- **React 19.x**: A JavaScript library for building user interfaces.
+- **TypeScript 5.x**: A typed superset of JavaScript that compiles to plain JavaScript, enhancing code quality and developer experience.
+- **Tailwind CSS 4.x**: A utility-first CSS framework for rapidly building custom designs.
+- **Framer Motion 12.x**: A production-ready motion library for React, enabling fluid animations.
+- **Lucide React**: A collection of beautiful and customizable open-source icons.
+- **React Icons**: A library for popular icon sets.
+- **clsx**: A tiny utility for constructing `className` strings conditionally.
 
-_(will be added later)_
+## Project Structure
 
----
+The project follows a standard Next.js directory structure, with a focus on modularity and maintainability:
 
-## 📂 Project Structure
-
-```bash
-/
-├── app/               # Next.js app router pages
-├── components/        # Reusable UI components
-├── public/            # Static assets (resume.pdf, images, etc.)
-├── context/           # Context, to manage state
-├── data/              # Projects data and temporary blogpost data
-├── sections/          # Sections
-└── ...
+```
+my-portfolio-website/
+├── .next/                    # Next.js build output
+├── node_modules/             # Project dependencies
+├── public/                   # Static assets (images, favicon, etc.)
+│   └── images/
+├── src/
+│   ├── app/                  # Next.js App Router root
+│   │   ├── favicon.ico
+│   │   ├── globals.css       # Global styles
+│   │   ├── layout.tsx        # Root layout for the application
+│   │   └── page.tsx          # Home page component
+│   ├── components/           # Reusable UI components
+│   ├── context/              # React Context API for global state (e.g., theme)
+│   ├── data/                 # Data files for projects, blog posts, etc.
+│   │   ├── blogPosts.ts
+│   │   └── projects.ts
+│   └── sections/             # Components for distinct sections of the website (e.g., Hero, About, Projects)
+├── .gitignore                # Specifies intentionally untracked files to ignore
+├── README.md                 # Project README file
+├── eslint.config.mjs         # ESLint configuration
+├── next-env.d.ts             # TypeScript declaration for Next.js environment variables
+├── next.config.ts            # Next.js configuration
+├── package-lock.json         # Dependency lock file
+├── package.json              # Project metadata and scripts
+├── postcss.config.mjs        # PostCSS configuration
+├── tailwind.config.js        # Tailwind CSS configuration
+└── tsconfig.json             # TypeScript configuration
 ```
 
-🛠️ Getting Started
+### Key Files and Directories:
 
-Clone the repo and install dependencies:
-git clone https://github.com/adewara/portfolio.git
-cd my-portfolio-website
-npm install
-
-Run the development server:
-npm run dev
-
-Open http://localhost:3000
-in your browser.
-
-🎯 Roadmap
-Multiple themes (light/dark)
-Blog post content system (MDX or CMS)
-More animations and micro-interactions
-
-🤝 Contributing
-
-This is a personal portfolio project, but suggestions and ideas are welcome!
-Feel free to open an issue or submit a PR.
-
-📬 Contact
-Website: adewara.vercel.app
-Email: adewaradan1@gmail.com
+- `src/app/page.tsx`: The main page component that renders the portfolio's homepage.
+- `src/app/layout.tsx`: Defines the root layout, including HTML structure, global styles, and context providers.
+- `src/data/projects.ts`: Contains an array of `Project` objects, each defining a project to be displayed on the portfolio.
+- `src/data/blogPosts.ts`: Contains an array of `BlogPost` objects, intended for a blog section (currently with placeholder "Coming Soon..." posts).
+- `src/components/`: Houses various reusable React components used throughout the site.
+- `src/sections/`: Organizes larger, section-specific components, improving code organization for different parts of the portfolio.
+- `public/images/`: Stores images used in projects or other parts of the website.

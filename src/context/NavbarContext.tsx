@@ -25,7 +25,7 @@ export function NavbarProvider({ children }: { children: ReactNode }) {
   const [scrolled, setScrolled] = useState(false);
   const [pastHero, setPastHero] = useState(false);
 
-  // ✅ Detect when hero leaves viewport
+  // Detect when hero leaves viewport
   useEffect(() => {
     const hero = document.getElementById("hero");
     if (!hero) return;
@@ -39,7 +39,7 @@ export function NavbarProvider({ children }: { children: ReactNode }) {
     return () => observer.disconnect();
   }, []);
 
-  // ✅ Handle scroll (only after hero section)
+  // Handle scroll (only after hero section)
   useEffect(() => {
     let lastScrollY = window.scrollY;
 
@@ -65,7 +65,7 @@ export function NavbarProvider({ children }: { children: ReactNode }) {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [pastHero]);
 
-  // ✅ Lock body scroll when sidebar open
+  // Lock body scroll when sidebar open
   useEffect(() => {
     if (open) {
       setShowOverlay(true);
