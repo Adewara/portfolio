@@ -2,7 +2,7 @@
 
 This repository contains the source code for my previous personal portfolio website, designed to showcase my projects, skills, and experience as a software developer. 
 
-Live demo: adewara.vercel.app
+Live demo: [https://.adewara.vercel.app]
 
 ## Table of Contents
 
